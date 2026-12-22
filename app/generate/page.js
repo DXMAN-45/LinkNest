@@ -1,6 +1,6 @@
 "use client"
 
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState, Suspense } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ToastContainer } from "react-toastify";
@@ -10,7 +10,7 @@ import "react-toastify/dist/ReactToastify.css";
 
 
 
-const generate = () => {
+const GenerateForm = () => {
   const searchParams = useSearchParams();
   
   useEffect(() => {
@@ -162,4 +162,10 @@ const generate = () => {
   )
 }
 
-export default generate
+export default function GeneratePage() {
+  return (
+    <Suspense fallback={<div>Loading...</div>}>
+      <GenerateForm />
+    </Suspense>
+  );
+}
