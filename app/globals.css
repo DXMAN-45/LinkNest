@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+
+
+
+@theme {
+  --color-navy: #0B1120;
+  --color-primary: #2563EB;
+  --color-accent: #3B82F6;
+  --color-card: #111C33;
+  --color-border: #1E293B;
+  --color-text: #F8FAFC;
+  --color-muted: #94A3B8;
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
